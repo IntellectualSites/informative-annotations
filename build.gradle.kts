@@ -7,7 +7,7 @@ plugins {
     `java-library`
     signing
 
-    id("com.diffplug.spotless") version "8.10.4"
+    id("com.diffplug.spotless") version "8.12.0"
     id("com.vanniktech.maven.publish") version "0.33.0"
 
     idea
